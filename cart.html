@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bean Boutique | Cart</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="cart">
+  <div class="page-shell">
+    <nav class="nav glass"><ul>
+      <li><a data-page="home" href="index.html">Home</a></li><li><a data-page="coffee" href="coffee-selection.html">Coffee Selection</a></li><li><a data-page="events" href="events-workshops.html">Events & Workshops</a></li><li><a data-page="cart" href="cart.html">Cart (<span data-cart-count>0</span>)</a></li><li><a data-page="offers" href="offers.html">Offers</a></li><li><a data-page="about" href="about-us.html">About Us</a></li><li><a data-page="contact" href="contact-us.html">Contact Us</a></li>
+    </ul></nav>
+    <main>
+      <section class="cart-layout glass">
+        <div>
+          <h1 class="section-title">Your Cart</h1>
+          <div id="cartItems"></div>
+        </div>
+        <aside class="card glass">
+          <h3>Order Summary</h3>
+          <p class="small">Estimated Total</p>
+          <p class="price" id="cartTotal">$0.00</p>
+          <div class="actions">
+            <button class="btn btn-primary">Checkout</button>
+            <button class="btn btn-danger" id="clearCartBtn">Clear Cart</button>
+          </div>
+        </aside>
+      </section>
+    </main>
+    <footer>Secure checkout powered by Bean Boutique.</footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

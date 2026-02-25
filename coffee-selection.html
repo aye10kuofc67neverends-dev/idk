@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bean Boutique | Coffee Selection</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="coffee">
+  <div class="page-shell">
+    <nav class="nav glass"><ul>
+      <li><a data-page="home" href="index.html">Home</a></li><li><a data-page="coffee" href="coffee-selection.html">Coffee Selection</a></li><li><a data-page="events" href="events-workshops.html">Events & Workshops</a></li><li><a data-page="cart" href="cart.html">Cart (<span data-cart-count>0</span>)</a></li><li><a data-page="offers" href="offers.html">Offers</a></li><li><a data-page="about" href="about-us.html">About Us</a></li><li><a data-page="contact" href="contact-us.html">Contact Us</a></li>
+    </ul></nav>
+    <main>
+      <section class="section glass">
+        <h1 class="section-title">Coffee Selection</h1>
+        <p class="small">Choose from three curated categories and add your favorites to cart.</p>
+      </section>
+
+      <section class="section glass">
+        <h2 class="section-title">Classic Coffee</h2>
+        <div class="grid">
+          <article class="card glass"><img class="thumb" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80" alt="Espresso" /><h3>Classic Espresso</h3><p class="price">$4.50</p><button class="btn btn-primary" data-add-product="espresso">Add to Cart</button></article>
+          <article class="card glass"><img class="thumb" src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80" alt="Cappuccino" /><h3>Velvet Cappuccino</h3><p class="price">$5.50</p><button class="btn btn-primary" data-add-product="cappuccino">Add to Cart</button></article>
+          <article class="card glass"><img class="thumb" src="https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=900&q=80" alt="Americano" /><h3>Bold Americano</h3><p class="price">$4.80</p><button class="btn btn-primary" data-add-product="americano">Add to Cart</button></article>
+        </div>
+      </section>
+
+      <section class="section glass">
+        <h2 class="section-title">Signature Drinks</h2>
+        <div class="grid">
+          <article class="card glass"><img class="thumb" src="https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?auto=format&fit=crop&w=900&q=80" alt="Caramel latte" /><h3>Caramel Cloud Latte</h3><p class="price">$6.50</p><button class="btn btn-primary" data-add-product="caramelCloud">Add to Cart</button></article>
+          <article class="card glass"><img class="thumb" src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=900&q=80" alt="Mocha" /><h3>Mocha Muse</h3><p class="price">$6.80</p><button class="btn btn-primary" data-add-product="mochaMuse">Add to Cart</button></article>
+          <article class="card glass"><img class="thumb" src="https://images.unsplash.com/photo-1517705008128-361805f42e86?auto=format&fit=crop&w=900&q=80" alt="Cold brew" /><h3>Rose Cold Brew</h3><p class="price">$6.20</p><button class="btn btn-primary" data-add-product="roseBrew">Add to Cart</button></article>
+        </div>
+      </section>
+
+      <section class="section glass">
+        <h2 class="section-title">Specialty Blends</h2>
+        <div class="grid">
+          <article class="card glass"><img class="thumb" src="https://picsum.photos/seed/bean-ethiopian/900/600" alt="Coffee beans" /><h3>Ethiopian Reserve</h3><p class="price">$7.40</p><button class="btn btn-primary" data-add-product="ethiopianReserve">Add to Cart</button></article>
+          <article class="card glass"><img class="thumb" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80" alt="Roasted beans" /><h3>Sumatra Night Roast</h3><p class="price">$7.10</p><button class="btn btn-primary" data-add-product="sumatraNight">Add to Cart</button></article>
+          <article class="card glass"><img class="thumb" src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=900&q=80" alt="Coffee bag" /><h3>Colombian Amber</h3><p class="price">$6.90</p><button class="btn btn-primary" data-add-product="colombianAmber">Add to Cart</button></article>
+        </div>
+      </section>
+    </main>
+    <footer>Bean Boutique • Freshly brewed excellence.</footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

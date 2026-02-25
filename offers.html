@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bean Boutique | Offers</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="offers">
+  <div class="page-shell">
+    <nav class="nav glass"><ul>
+      <li><a data-page="home" href="index.html">Home</a></li><li><a data-page="coffee" href="coffee-selection.html">Coffee Selection</a></li><li><a data-page="events" href="events-workshops.html">Events & Workshops</a></li><li><a data-page="cart" href="cart.html">Cart (<span data-cart-count>0</span>)</a></li><li><a data-page="offers" href="offers.html">Offers</a></li><li><a data-page="about" href="about-us.html">About Us</a></li><li><a data-page="contact" href="contact-us.html">Contact Us</a></li>
+    </ul></nav>
+    <main>
+      <section class="section glass">
+        <h1 class="section-title">Current Offers</h1>
+        <div class="grid">
+          <article class="card glass">
+            <h3>Morning Pastry Bundle</h3>
+            <p>Any classic coffee plus artisan pastry at a friendly combo price.</p>
+            <p class="price">$8.90</p>
+            <button class="btn btn-primary" data-add-product="pastryBundle">Add to Cart</button>
+          </article>
+          <article class="card glass">
+            <h3>Signature Duo Deal</h3>
+            <p>Grab any two signature drinks and save on your second cup.</p>
+            <p class="price">$11.50</p>
+            <button class="btn btn-primary" data-add-product="duoDeal">Add to Cart</button>
+          </article>
+          <article class="card glass">
+            <h3>Workshop Pass Discount</h3>
+            <p>Limited-time pass for our latte art workshop with tasting included.</p>
+            <p class="price">$15.00</p>
+            <button class="btn btn-primary" data-add-product="workshopPass">Add to Cart</button>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer>Offers refresh weekly. Check back often.</footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
